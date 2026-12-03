@@ -1,0 +1,27 @@
+PROYECTO DE INICIO DE SESION EN PYTHON
+
+ARCHIVOS:
+- main.py: inicia el programa.
+- interfaz.py: contiene la ventana de Tkinter.
+- logica_negocio.py: consulta y valida el archivo CSV.
+- usuario.py: contiene la clase Usuario.
+- usuarios.csv: almacena los usuarios de prueba.
+
+COMO EJECUTAR:
+1. Extrae todos los archivos en una misma carpeta.
+2. Abre esa carpeta en Visual Studio Code o en una terminal.
+3. Ejecuta: python main.py
+
+CREDENCIALES DE PRUEBA:
+Correo: jacobo@gmail.com
+Contrasena: 12345
+
+Tambien puedes probar:
+Correo: usuario@gmail.com
+Contrasena: clave123
+
+NOTA:
+Este proyecto usa contrasenas en texto plano en el CSV para mantener
+la estructura sencilla del ejercicio y del diagrama. Es solo para
+pruebas académicas; una aplicación real debe guardar contraseñas
+con un algoritmo seguro de hash y no en texto plano.
